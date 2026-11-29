@@ -1,3 +1,4 @@
+import november29Posts from './municipal-nov29.json';
 import november26Posts from './municipal-nov26.json';
 import november24Posts from './municipal-nov24.json';
 import november22Posts from './municipal-nov22.json';
@@ -23,6 +24,7 @@ const shared = {
 };
 
 const municipalCandidates: BlogPostMeta[] = [
+  ...(november29Posts as BlogPostMeta[]),
   ...(november26Posts as BlogPostMeta[]),
   ...(november24Posts as BlogPostMeta[]),
   ...(november22Posts as BlogPostMeta[]),
