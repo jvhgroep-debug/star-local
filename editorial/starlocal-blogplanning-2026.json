@@ -1643,12 +1643,12 @@
       "slug": "roermond-domein-verhuizen-website-email-afspraken",
       "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
       "photoType": "existing-owner-portfolio",
-      "status": "source-written",
-      "published": false,
-      "sourceCommitted": false,
-      "deploymentConfirmed": false,
-      "liveChecked": false,
-      "whatsappChecked": false,
+      "status": "public-verified",
+      "published": true,
+      "sourceCommitted": true,
+      "deploymentConfirmed": true,
+      "liveChecked": true,
+      "whatsappChecked": true,
       "editorialIntent": "Welke afspraken over domein, website en e-mail zijn nodig voordat ik naar een andere websitebouwer overstap?",
       "scheduledAt": "2026-11-29T04:00:00+04:00",
       "batchSlot": 1,
@@ -1688,7 +1688,21 @@
         "openPullRequests": 0,
         "activeActions": 0,
         "previousDeployment": "959f786a-55a6-450d-934b-718d99cacaed completed/success"
-      }
+      },
+      "previousEditorialAssignment": {
+        "topic": "Eigen domein en herkenbaar bedrijfscontact",
+        "title": "Roermond: Een herkenbare domeinnaam en zakelijke contactroute kiezen",
+        "editorialIntent": "Een herkenbare domeinnaam en zakelijke contactroute kiezen"
+      },
+      "publicVerifiedAt": "2026-11-29T04:12:10.865843+04:00",
+      "sourceCommit": "4f47664fe609cfce756a7ad413cacb62fbce387e",
+      "deploymentCommit": "e45d479fe598bda0717e588d459ecedb06ad4bd7",
+      "previewDeploymentId": "07c59254-fcc8-448e-b9ca-2781ce977be2",
+      "deploymentId": "850c3042-d838-4b4c-9f43-7d9e9a5592b1",
+      "pullRequest": 36,
+      "url": "https://www.starlocal.nl/blog/roermond-domein-verhuizen-website-email-afspraken/",
+      "verification": "Cloudflare preview and production completed/success. Actual www.starlocal.nl article: unique SEO title/meta, one H1, selfcanonical, BlogPosting actual datePublished, loaded1200x900 approved own-site image/OG and no caption. Blog overview, Roermond context and actual sitemap-0.xml contain URL. Existing31684002350questions opened/closed with Roermond, company/goal/optionalURL/service/question; nothing sent. npm ci/build and existing calendar/HTML/SEO/link/asset/WhatsApp checks passed;6413existing title/H1/canonicals retained;49cancelled original slots unchanged. Metadata-only checkpoint [skip ci].",
+      "photoGenerated": false
     },
     {
       "slot": 53,
