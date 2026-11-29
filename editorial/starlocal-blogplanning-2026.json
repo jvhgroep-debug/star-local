@@ -1638,18 +1638,18 @@
       "website": "starlocal.nl",
       "municipality": "Roermond",
       "originalPlannedAt": "2026-11-27T15:00:00+04:00",
-      "topic": "Eigen domein en herkenbaar bedrijfscontact",
-      "title": "Roermond: Een herkenbare domeinnaam en zakelijke contactroute kiezen",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Overstap voorbereiden: domeinregistratie, hosting en e-mail afzonderlijk afspreken",
+      "title": "Een andere websitebouwer: wat spreekt u af over domein en e-mail?",
+      "slug": "roermond-domein-verhuizen-website-email-afspraken",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "existing-owner-portfolio",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Een herkenbare domeinnaam en zakelijke contactroute kiezen",
+      "editorialIntent": "Welke afspraken over domein, website en e-mail zijn nodig voordat ik naar een andere websitebouwer overstap?",
       "scheduledAt": "2026-11-29T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -1659,7 +1659,36 @@
         "editorialIntent": "Wanneer heeft uw klant een tweede taal nodig?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Roermond|2026-11-13T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "datePublished": "2026-11-29T04:06:54.092959+04:00",
+      "imageApproved": true,
+      "photoPermission": "Johan: bestaande eigen portfolioafbeeldingen toegestaan; visueel geïnspecteerd 29 november 2026. Eigen Star Local-site; geen Roermond-klantcase; geen zichtbaar herkomstbijschrift.",
+      "sourceReferences": [
+        "src/data/services.ts",
+        "https://www.sidn.nl/nl-domeinnaam/domeinnaam-verhuizen",
+        "https://www.sidn.nl/nl-domeinnaam/contactgegevens-wijzigen"
+      ],
+      "qualityReview": {
+        "at": "2026-11-29T04:06:54.092959+04:00",
+        "compared": [
+          "all existing blog metadata and body sources",
+          "services.ts domain/hosting/SEO services",
+          "Roermond landing page",
+          "harderwijk-eigen-domein-zakelijk-contact",
+          "breda-website-vernieuwen-bestaande-links-behouden",
+          "montfoort-website-offerte-werkzaamheden-vergelijken"
+        ],
+        "decision": "Original name/contact-selection topic already covered; narrowed to operational registrar transfer decision, separate subscriptions, administrative contact and acceptance responsibilities. Distinct from choosing a name or preserving page URLs."
+      },
+      "concurrencyCheck": {
+        "at": "2026-11-29T04:06:54.092959+04:00",
+        "runId": "e66d0eb1-0fa8-8324-907e-8b5ebc677245",
+        "previousRun": "d120e90d-57d0-8324-9a10-91d5b570a078 completed",
+        "mainSha": "1dd3f72b9e5d915ebc5f86785cf1cb8f3aee0373",
+        "openPullRequests": 0,
+        "activeActions": 0,
+        "previousDeployment": "959f786a-55a6-450d-934b-718d99cacaed completed/success"
+      }
     },
     {
       "slot": 53,
