@@ -1758,18 +1758,18 @@
       "website": "starlocal.nl",
       "municipality": "Rotterdam",
       "originalPlannedAt": "2026-11-30T15:00:00+04:00",
-      "topic": "Dienstinformatie voor maatwerkproducten",
-      "title": "Rotterdam: Welke informatie helpt bij een maatwerkaanvraag?",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Uitleg bij een bijlageveld in een offerteaanvraag",
+      "title": "Een bijlage bij uw offerteformulier: welke uitleg heeft de klant nodig?",
+      "slug": "rotterdam-offerteformulier-bijlage-uitleg",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "existing-own-website-portfolio",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Welke informatie helpt bij een maatwerkaanvraag?",
+      "editorialIntent": "Welke uitleg en voorwaarden zet ik vóór een bijlageveld, zodat een klant weet wat hij moet aanleveren en zonder passend bestand verder kan?",
       "scheduledAt": "2026-12-01T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -1779,7 +1779,33 @@
         "editorialIntent": "Wat toont een starter zonder openbare klantcases?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Rotterdam|2026-11-13T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "imageApproved": true,
+      "photoPermission": "Owner-approved own Star Local image1200x900 visually inspected1December. Internal provenance; no caption, no Rotterdamcustomer/result claim.",
+      "datePublished": "2026-12-01T04:00:51.149006+04:00",
+      "language": "nl-NL",
+      "qualityReview": {
+        "reviewedAt": "2026-12-01T04:00:51.149006+04:00",
+        "originalOverlap": "Planned generic maatwerkaanvraag duplicates Utrecht27October product explanation and Houten15November alternative specification.",
+        "newAngle": "Attachment-specific content planning: purpose and role of an upload, confirmed actual constraints, required/optional/later, non-attachment route and agreed handover demonstration. Etten-Leur intake only mentions later documents; Montfoort mentions upload as scope question; Bunnik covers error recovery. No existing attachment-instruction guide; all current blog sources and service/municipal templates compared.",
+        "sources": [
+          "src/data/services.ts",
+          "src/data/blog",
+          "src/views/WebsiteLatenMakenCityPage.astro",
+          "https://www.w3.org/WAI/tutorials/forms/instructions/"
+        ],
+        "primarySourceCheckedAt": "2026-12-01T04:00:51.149006+04:00"
+      },
+      "priorPublicationCheck": {
+        "main": "881eca01f2a8d2a1bf81333ab200a379c8fe5ad3",
+        "priorProduction": "e45d479fe598bda0717e588d459ecedb06ad4bd7",
+        "priorDeployment": "850c3042-d838-4b4c-9f43-7d9e9a5592b1 completed/success fresh read",
+        "openPRs": 0,
+        "actions": 0,
+        "previousRun": "f26ed8b8-4b40-832e-b85a-586ce099ad6a completed",
+        "ownRun": "ef48f12e-1ecc-832e-b2f3-aaf0284e617b",
+        "sharedLockClaimed": false
+      }
     },
     {
       "slot": 56,
