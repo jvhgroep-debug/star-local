@@ -1870,18 +1870,18 @@
       "website": "starlocal.nl",
       "municipality": "Montfoort",
       "originalPlannedAt": "2026-12-02T15:00:00+04:00",
-      "topic": "Offertevoorbereiding bij websitebouw",
-      "title": "Montfoort: Uw website-opdracht voorbereiden zonder een wensenlijst vol losse functies",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Feedback op een conceptwebsite verzamelen",
+      "title": "Een conceptwebsite beoordelen: hoe geeft u bruikbare feedback?",
+      "slug": "montfoort-conceptwebsite-feedback-verzamelen",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "existing-own-website-portfolio",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Uw website-opdracht voorbereiden zonder een wensenlijst vol losse functies",
+      "editorialIntent": "Hoe verzamel ik terugvindbare, onderling afgestemde feedback op een conceptwebsite voordat ik de volgende stap met de bouwer afspreek?",
       "scheduledAt": "2026-12-03T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -1891,7 +1891,31 @@
         "editorialIntent": "Welke informatie helpt bij een maatwerkaanvraag?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Montfoort|2026-11-13T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "imageApproved": true,
+      "photoPermission": "Johan authorised existing own image; visually inspected3December1200x900; internal provenance/no caption/no Montfoortcustomer claim.",
+      "datePublished": "2026-12-03T04:13:57.930458+04:00",
+      "language": "nl-NL",
+      "qualityReview": {
+        "reviewedAt": "2026-12-03T04:13:57.930458+04:00",
+        "originalOverlap": "Generic website-opdracht duplicates Bunnik29October; Montfoort1November already compares scope/offers.",
+        "newAngle": "Post-concept review procedure: shared revision, five-column numbered issue register, conflicting decisions, correction versus scope change, per-point recheck. Prior brief/offerte guides only briefly mention who reviews and bundles comments; no concrete feedback register and closure workflow. All current blog data and service/city templates compared.",
+        "sources": [
+          "src/data/blog",
+          "src/data/services.ts",
+          "src/views/WebsiteLatenMakenCityPage.astro",
+          "https://www.starlocal.nl/diensten/website-laten-maken/"
+        ]
+      },
+      "priorPublicationCheck": {
+        "main": "40efcc32d272da2e233cfd46b5794b082b784e1e",
+        "priorDeployment": "503bcb29-d747-4b3d-91ca-034272cd4023 completed/success fresh check",
+        "openPRs": 0,
+        "actions": 0,
+        "ownRun": "4f845d5d-9808-8332-b343-e5c3fa72f58b",
+        "previousRun": "96fc2deb-3054-8332-ad19-597540630786 completed early",
+        "sharedLockClaimed": false
+      }
     },
     {
       "slot": 59,
