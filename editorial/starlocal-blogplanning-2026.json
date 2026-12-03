@@ -1875,12 +1875,12 @@
       "slug": "montfoort-conceptwebsite-feedback-verzamelen",
       "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
       "photoType": "existing-own-website-portfolio",
-      "status": "source-written",
-      "published": false,
-      "sourceCommitted": false,
-      "deploymentConfirmed": false,
-      "liveChecked": false,
-      "whatsappChecked": false,
+      "status": "public-verified",
+      "published": true,
+      "sourceCommitted": true,
+      "deploymentConfirmed": true,
+      "liveChecked": true,
+      "whatsappChecked": true,
       "editorialIntent": "Hoe verzamel ik terugvindbare, onderling afgestemde feedback op een conceptwebsite voordat ik de volgende stap met de bouwer afspreek?",
       "scheduledAt": "2026-12-03T04:00:00+04:00",
       "batchSlot": 1,
@@ -1915,7 +1915,13 @@
         "ownRun": "4f845d5d-9808-8332-b343-e5c3fa72f58b",
         "previousRun": "96fc2deb-3054-8332-ad19-597540630786 completed early",
         "sharedLockClaimed": false
-      }
+      },
+      "sourceCommit": "d1d1ef61b05fe6b9775285620e43e09916f766d1",
+      "productionCommit": "748b7e507543717d6e6ff0a3c7e8073fd81ea7d9",
+      "deploymentId": "bfbfb59f-557e-41f8-9f30-988eee66696e",
+      "publicVerifiedAt": "2026-12-03T04:20:23.252216+04:00",
+      "url": "https://www.starlocal.nl/blog/montfoort-conceptwebsite-feedback-verzamelen/",
+      "verification": "Cloudflare preview and production completed/success. Real www.starlocal.nl article uniqueSEO/oneH1/selfcanonical/BlogPosting actualdate/photo1200x900/OG/no caption; blog overview, Montfoort context and actual sitemap-0.xml verified. Existing WhatsApp questions opened/closed with Montfoort and correct fields; number/provenance/title/URL/encoding mocked code check passed. No messages sent. npm ci/build, selection/calendar/HTML/assets/links/WhatsApp checks passed;6415 baselineoldpage titles/H1/canonicals plus1December source retained;49cancelled. Metadata checkpoint only."
     },
     {
       "slot": 59,
