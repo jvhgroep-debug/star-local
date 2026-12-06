@@ -1982,12 +1982,12 @@
       "slug": "voerendaal-aanvragen-sluitingsdatum-afhandelen",
       "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
       "photoType": "existing-own-website-portfolio",
-      "status": "source-written",
-      "published": false,
-      "sourceCommitted": false,
-      "deploymentConfirmed": false,
-      "liveChecked": false,
-      "whatsappChecked": false,
+      "status": "public-verified",
+      "published": true,
+      "sourceCommitted": true,
+      "deploymentConfirmed": true,
+      "liveChecked": true,
+      "whatsappChecked": true,
       "editorialIntent": "Hoe behandel ik ontvangen, late of onduidelijke aanvragen rond een sluitingsdatum consistent?",
       "scheduledAt": "2026-12-06T04:00:00+04:00",
       "batchSlot": 1,
@@ -2017,7 +2017,13 @@
         "ownRun": "44ef56c2-c4a8-832e-9085-beb910a04288",
         "openPRs": 0,
         "activeActions": 0
-      }
+      },
+      "sourceCommit": "f99348a9f42e6f3c6b300b9f4d75a7f0abab51e8",
+      "productionCommit": "4776a66d222783dd0fb4892759974345a6f29401",
+      "deploymentId": "4dcf2d6a-6bbf-414c-ab3f-02f64a702751",
+      "publicVerifiedAt": "2026-12-06T04:08:39.059007+04:00",
+      "url": "https://www.starlocal.nl/blog/voerendaal-aanvragen-sluitingsdatum-afhandelen/",
+      "verification": "Cloudflare Pages successful for production commit; article, image 1200x900, canonical, BlogPosting date, blog index, Voerendaal context and sitemap-0.xml verified directly on www.starlocal.nl. Existing WhatsApp fields, destination and provenance checked in source and public HTML. No messages sent. Preview and local build passed."
     },
     {
       "slot": 62,
