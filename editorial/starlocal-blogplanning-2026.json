@@ -2084,12 +2084,12 @@
       "slug": "meerssen-bestelling-wisselen-afhalen-bezorgen",
       "imageSource": "https://www.starlocal.nl/images/projects/project-super-pasta-dubai.webp",
       "photoType": "existing-own-portfolio-screenshot",
-      "status": "source-written",
-      "published": false,
-      "sourceCommitted": false,
-      "deploymentConfirmed": false,
-      "liveChecked": false,
-      "whatsappChecked": false,
+      "status": "public-verified",
+      "published": true,
+      "sourceCommitted": true,
+      "deploymentConfirmed": true,
+      "liveChecked": true,
+      "whatsappChecked": true,
       "editorialIntent": "Wat toont mijn site als een klant met een gevulde winkelmand wisselt tussen afhalen en bezorgen?",
       "scheduledAt": "2026-12-08T04:00:00+04:00",
       "batchSlot": 1,
@@ -2118,7 +2118,13 @@
         "previousRun": "8 December 03:00 completed with AJ Taxi verified and Captain Crabby’s editorial skip",
         "openPRs": 0,
         "activeActions": 0
-      }
+      },
+      "sourceCommit": "6be58a3492cb9504e64831e85f3c468c18b179e9",
+      "productionCommit": "a714384b330f646d0db2e9b81b90901a81999610",
+      "deploymentId": "521a103e-584c-41ac-8681-1e9c11b08048",
+      "publicVerifiedAt": "2026-12-08T04:11:16.633583+04:00",
+      "url": "https://www.starlocal.nl/blog/meerssen-bestelling-wisselen-afhalen-bezorgen/",
+      "verification": "Cloudflare Pages completed successfully for the exact production commit. Public article, approved 1200x750 image, one H1, title/meta/canonical, actual BlogPosting date, Meerssen context, overview, sitemap-0.xml, contact form and unchanged WhatsApp fields/number/provenance checked. npm ci/build and local links/assets passed. No requests or messages sent."
     },
     {
       "slot": 65,
