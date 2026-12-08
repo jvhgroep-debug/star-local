@@ -2079,18 +2079,18 @@
       "website": "starlocal.nl",
       "municipality": "Meerssen",
       "originalPlannedAt": "2026-12-07T15:00:00+04:00",
-      "topic": "Afhalen versus bezorgen uitleggen",
-      "title": "Meerssen: Laat klanten de juiste bestelroute kiezen",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Wisselen van bestelwijze nadat een klant de winkelmand heeft gevuld",
+      "title": "Van bezorgen naar afhalen wisselen: wat ziet uw klant vóór betaling?",
+      "slug": "meerssen-bestelling-wisselen-afhalen-bezorgen",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-super-pasta-dubai.webp",
+      "photoType": "existing-own-portfolio-screenshot",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Laat klanten de juiste bestelroute kiezen",
+      "editorialIntent": "Wat toont mijn site als een klant met een gevulde winkelmand wisselt tussen afhalen en bezorgen?",
       "scheduledAt": "2026-12-08T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -2100,7 +2100,25 @@
         "editorialIntent": "Wat kan een onbekende bezoeker over uw bedrijf controleren?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Meerssen|2026-11-16T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "datePublished": "2026-12-08T04:06:46.763808+04:00",
+      "language": "nl-NL",
+      "imageApproved": true,
+      "photoPermission": "Johan 30 October authorization for existing approved website/portfolio images. Existing Super Pasta portfolio screenshot, visually checked 8 December, used only as editorial illustration; no example of the described switch or local case.",
+      "qualityReview": {
+        "reviewedAt": "2026-12-08T04:06:46.763808+04:00",
+        "originalOverlap": "Rotterdam already explains initial choice, routing and clear labels; Opmeer covers stock, Bunnik form feedback, and Voerendaal deadlines.",
+        "newAngle": "Preserve or deliberately reset a partially composed order when switching fulfilment; show article changes, exact time/cost/address changes, and test pass/partial/reset cases. No assumption that a specific provider supports transfer. Current webshop, SEO and Meerssen pages describe services without this workflow."
+      },
+      "priorPublicationCheck": {
+        "checkedAt": "2026-12-08T04:06:46.763808+04:00",
+        "main": "68948cf5267807ea64be1762ebe393d1d0856982",
+        "priorProductionCommit": "4776a66d222783dd0fb4892759974345a6f29401",
+        "priorDeployment": "4dcf2d6a-6bbf-414c-ab3f-02f64a702751 Cloudflare Pages completed successfully",
+        "previousRun": "8 December 03:00 completed with AJ Taxi verified and Captain Crabby’s editorial skip",
+        "openPRs": 0,
+        "activeActions": 0
+      }
     },
     {
       "slot": 65,
