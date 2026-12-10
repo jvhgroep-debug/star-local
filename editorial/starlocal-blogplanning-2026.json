@@ -2185,12 +2185,12 @@
       "slug": "heemstede-projectpagina-vaste-opmaak-of-maatwerk",
       "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
       "photoType": "existing-own-portfolio-screenshot",
-      "status": "source-written",
-      "published": false,
-      "sourceCommitted": false,
-      "deploymentConfirmed": false,
-      "liveChecked": false,
-      "whatsappChecked": false,
+      "status": "public-verified",
+      "published": true,
+      "sourceCommitted": true,
+      "deploymentConfirmed": true,
+      "liveChecked": true,
+      "whatsappChecked": true,
       "editorialIntent": "Wanneer vraagt u één herbruikbare indeling voor uw projectportfolio aan en wanneer vraagt een project een eigen opmaak?",
       "scheduledAt": "2026-12-10T04:00:00+04:00",
       "batchSlot": 1,
@@ -2219,7 +2219,13 @@
         "openPRs": 0,
         "activeActions": 0
       },
-      "url": "https://www.starlocal.nl/blog/heemstede-projectpagina-vaste-opmaak-of-maatwerk/"
+      "url": "https://www.starlocal.nl/blog/heemstede-projectpagina-vaste-opmaak-of-maatwerk/",
+      "sourceCommit": "4f2526d64ffde702d28b658563bfb9dcb924a0e2",
+      "productionCommit": "84ef8540753a21fea969db82cf3fca2761a5fe61",
+      "deploymentId": "99d99fdf-b847-48b5-9f02-d55e2a5a78f2",
+      "previewDeploymentId": "5085c2b6-38c1-4bf2-9b6c-52404ece770e",
+      "publicVerifiedAt": "2026-12-10T04:04:04.749436+04:00",
+      "verification": "Cloudflare preview and production completed successfully. Real article, approved WebP, overview, Heemstede context, sitemap-0.xml and contact returned HTTP 200. One H1, canonical, SEO, BlogPosting date and exactly one contextual quote button beside the existing floating control verified. Source popup script mock verified number, fields, provenance, article and URL encoding. npm ci/build, calendar, all blog internal links/assets passed. No request or message sent."
     },
     {
       "slot": 68,
