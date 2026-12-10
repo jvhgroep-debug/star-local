@@ -2180,18 +2180,18 @@
       "website": "starlocal.nl",
       "municipality": "Heemstede",
       "originalPlannedAt": "2026-12-09T15:00:00+04:00",
-      "topic": "Kostenfactoren van een website",
-      "title": "Heemstede: Welke keuzes bepalen het werk aan een bedrijfswebsite?",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Vaste opmaak of maatwerk voor projectpagina’s",
+      "title": "Projecten op uw website: één vaste opmaak of maatwerk per project?",
+      "slug": "heemstede-projectpagina-vaste-opmaak-of-maatwerk",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "existing-own-portfolio-screenshot",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Welke keuzes bepalen het werk aan een bedrijfswebsite?",
+      "editorialIntent": "Wanneer vraagt u één herbruikbare indeling voor uw projectportfolio aan en wanneer vraagt een project een eigen opmaak?",
       "scheduledAt": "2026-12-10T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -2201,7 +2201,25 @@
         "editorialIntent": "Wanneer verdient een dienst een eigen pagina?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Heemstede|2026-11-16T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "datePublished": "2026-12-10T04:00:22.241459+04:00",
+      "language": "nl-NL",
+      "imageApproved": true,
+      "photoPermission": "Johan 30 October authorization for current own site imagery. Own Star Local homepage screenshot visually reviewed 10 December; illustration only, no Heemstede customer or results claim.",
+      "qualityReview": {
+        "reviewedAt": "2026-12-10T04:00:22.241459+04:00",
+        "newAngle": "The original general pricing angle repeats Montfoort (scope, SEO, content and quoting) and Bunnik (brief preparation). This article handles a specific work decision: two contrasting sample projects, required versus optional sections, scope of initial content entry and future editing. The Oisterwijk guide is about giving services their own pages, not structuring individual case entries. Current website/SEO/Heemstede and portfolio sources do not cover this workflow."
+      },
+      "priorPublicationCheck": {
+        "checkedAt": "2026-12-10T04:00:22.241459+04:00",
+        "main": "3a59dfb4746f68a3404c72e7db21ae8756e0bb43",
+        "priorProductionCommit": "a714384b330f646d0db2e9b81b90901a81999610",
+        "priorDeployment": "521a103e-584c-41ac-8681-1e9c11b08048 completed/success",
+        "previousRun": "10 December 03:00 completed; Captain Crabby quality skip and AJ Taxi public-verified",
+        "openPRs": 0,
+        "activeActions": 0
+      },
+      "url": "https://www.starlocal.nl/blog/heemstede-projectpagina-vaste-opmaak-of-maatwerk/"
     },
     {
       "slot": 68,
