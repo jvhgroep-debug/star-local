@@ -2281,18 +2281,18 @@
       "website": "starlocal.nl",
       "municipality": "Opmeer",
       "originalPlannedAt": "2026-12-11T15:00:00+04:00",
-      "topic": "Aanbod voor particuliere en zakelijke klanten",
-      "title": "Opmeer: Twee klantgroepen helder helpen op één website",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Besteleenheid en minimale afname voor particuliere en zakelijke klanten",
+      "title": "Per stuk of per doos: hoe maakt u bestelhoeveelheden duidelijk op uw webshop?",
+      "slug": "opmeer-webshop-per-stuk-per-doos-minimale-afname",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "existing-own-portfolio-screenshot",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Twee klantgroepen helder helpen op één website",
+      "editorialIntent": "Hoe toont een webshop losse stuks, doosinhoud en eventuele minimale afname voor verschillende klantgroepen?",
       "scheduledAt": "2026-12-13T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -2302,7 +2302,34 @@
         "editorialIntent": "Wat ziet een mobiele bezoeker vóór hij moet scrollen?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Opmeer|2026-11-18T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "datePublished": "2026-12-13T04:03:25.539967+04:00",
+      "language": "nl-NL",
+      "imageApproved": true,
+      "photoPermission": "Johan 30 October authorization for existing own imagery. Own Star Local website screenshot visually checked 13 December; generic illustration only, no local client case or result claim.",
+      "qualityReview": {
+        "reviewedAt": "2026-12-13T04:03:25.539967+04:00",
+        "newAngle": "Original broad audience question overlaps Druten navigation and Voerendaal intake guides. Specific alternative: clarify sales unit, contents per package, minimum quantity, permitted multiples, and order summary for one product sold to business/private customers. Houten compares alternative product specifications; Etten-Leur assortment and Opmeer stock guide address different decisions. No existing blog covers the unit/minimum distinction or simple quantity arithmetic. Current site confirms custom webshop and SEO offers, no invented package inclusion, inventory, pricing, legal or ranking claims.",
+        "sources": [
+          "src/data/services.ts",
+          "src/data/blog/municipal-oct27.json",
+          "src/data/blog/municipal-nov01.json",
+          "src/data/blog/municipal-nov03.json",
+          "src/data/blog/municipal-nov05.json",
+          "src/data/blog/municipal-dec03.json",
+          "https://www.starlocal.nl/blog/",
+          "https://www.starlocal.nl/website-laten-maken/opmeer/"
+        ]
+      },
+      "priorPublicationCheck": {
+        "checkedAt": "2026-12-13T04:03:25.539967+04:00",
+        "main": "f7cf9f3ec0f6716ef67e55063edb4d07f4c878c1",
+        "priorProductionCommit": "84ef8540753a21fea969db82cf3fca2761a5fe61",
+        "priorDeployment": "99d99fdf-b847-48b5-9f02-d55e2a5a78f2 completed/success",
+        "previousRun": "7de27ba3-9b64-8324-8775-7494b955dff1 completed; no publication",
+        "openPRs": 0,
+        "activeActions": 0
+      }
     },
     {
       "slot": 71,
