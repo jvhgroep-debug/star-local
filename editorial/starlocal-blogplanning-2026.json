@@ -2393,17 +2393,17 @@
       "municipality": "Oisterwijk",
       "originalPlannedAt": "2026-12-14T15:00:00+04:00",
       "topic": "Vertrouwen met controleerbare bedrijfsinformatie",
-      "title": "Oisterwijk: Wat kan een onbekende bezoeker over uw bedrijf controleren?",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "title": "Een andere naam op uw offerte dan op uw website? Leg het verschil uit",
+      "slug": "oisterwijk-bedrijfsnaam-offerte-website-verschilt",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "approved own portfolio photo",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Wat kan een onbekende bezoeker over uw bedrijf controleren?",
+      "editorialIntent": "Hoe helpt u een nieuwe klant de andere naam op uw offerte te herkennen?",
       "scheduledAt": "2026-12-15T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -2413,7 +2413,16 @@
         "editorialIntent": "Een QR-code naar een bruikbare websitebestemming laten leiden"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Oisterwijk|2026-11-18T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "datePublished": "2026-12-16T04:04:05.822518+04:00",
+      "publishAt": "2026-12-15T04:00:00+04:00",
+      "priorPublicationCheck": {
+        "main": "1b24be7f672266877142dd92786f619587465607",
+        "latestProduction": "8d0fc6a995aea2c3b3c984c40c451be5e419a847",
+        "deploymentId": "2ae7b743-cac4-4527-9258-1b430d00f7a7",
+        "status": "Cloudflare Pages check run completed/success; actual article of 13 December independently checked; main metadata only, no open PRs or Actions. Existing draft resumed.",
+        "checkedAt": "2026-12-16T04:04:05.822518+04:00"
+      }
     },
     {
       "slot": 74,
