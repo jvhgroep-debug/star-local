@@ -2490,17 +2490,17 @@
       "municipality": "Etten-Leur",
       "originalPlannedAt": "2026-12-16T15:00:00+04:00",
       "topic": "Contact voor bestaande klanten",
-      "title": "Etten-Leur: Geef bestaande klanten een eigen herkenbare contactroute",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "title": "Servicemelding verstuurd: hoe laat uw website zien wat er nu gebeurt?",
+      "slug": "etten-leur-bevestiging-servicemelding-website",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "approved own portfolio photo",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Geef bestaande klanten een eigen herkenbare contactroute",
+      "editorialIntent": "Hoe bevestigt een website een servicemelding, en wat toont hij als ontvangst onzeker is?",
       "scheduledAt": "2026-12-17T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -2510,7 +2510,19 @@
         "editorialIntent": "Welke informatie wil een zakelijke opdrachtgever eerst zien?"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Etten-Leur|2026-11-18T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "datePublished": "2026-12-17T04:00:33.935388+04:00",
+      "language": "nl-NL",
+      "imageApproved": true,
+      "photoPermission": "Johan 30 October; existing Star Local portfolio, no local client claim.",
+      "qualityReview": "Heemstede already covers routing existing customers. This article addresses the after-send states, alternatives when an email never arrives, and avoiding double submissions. No service-level guarantees.",
+      "priorPublicationCheck": {
+        "main": "8fb2ebf346c70c752be6793c968459a8887929ce",
+        "latestProduction": "a90c8ff2f4e4168dce34f2f0abe2aa0ba07d53db",
+        "deployment": "5636473e-83c5-461d-b03d-61d890791523 succeeded",
+        "previousRun": "4a0938b7-6fc4-832c-b0ce-d86396995434 completed",
+        "checkedAt": "2026-12-17T04:00:33.935388+04:00"
+      }
     },
     {
       "slot": 77,
