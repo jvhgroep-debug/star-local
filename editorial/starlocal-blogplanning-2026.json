@@ -2585,18 +2585,18 @@
       "website": "starlocal.nl",
       "municipality": "Breda",
       "originalPlannedAt": "2026-12-18T15:00:00+04:00",
-      "topic": "Voorraad en beschikbaarheid communiceren",
-      "title": "Breda: Vermeld wat een productpagina wel en niet kan bevestigen",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Een alternatief tonen bij een uitverkocht webshopproduct",
+      "title": "Product uitverkocht? Zo toont u een alternatief waarop de klant bewust kan kiezen",
+      "slug": "breda-uitverkocht-product-alternatief-tonen",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-dutch-food-dubai.webp",
+      "photoType": "existing-company-portfolio",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
       "liveChecked": false,
       "whatsappChecked": false,
-      "editorialIntent": "Vermeld wat een productpagina wel en niet kan bevestigen",
+      "editorialIntent": "Hoe toon ik naast een uitverkocht product een duidelijk alternatief dat de klant zelf kan kiezen?",
       "scheduledAt": "2026-12-20T04:00:00+04:00",
       "batchSlot": 1,
       "originalEditorialAssignment": {
@@ -2606,7 +2606,29 @@
         "editorialIntent": "Vind de juiste dienst zonder een lang menu"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Breda|2026-11-20T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "photoApproval": "Johan 30 oktober; bestaande Dutch Food Dubai-portfolioscreenshot, visueel bevestigd 20 december. Geen voorbeeld van werkelijke huidige voorraad of Breda-klantcase.",
+      "actualPublishedAt": "2026-12-20T04:03:44.519860+04:00",
+      "photoGenerated": false,
+      "language": "nl-NL",
+      "priorPublicationCheck": {
+        "checkedAt": "2026-12-20T04:03:44.519860+04:00",
+        "sourceBase": "2cd7695b3c822657f3b38abfcd45f49d87121105",
+        "priorProduction": "82a3441d-a1b9-43b1-9cf1-96365601f378 completed/success",
+        "openPRs": 0,
+        "activeActions": 0,
+        "priorRun": "352cf19a-4e98-8328-9a37-e4e190a1425e completed",
+        "currentRun": "4d4ad1c1-1278-832e-ba9a-428c7f778220"
+      },
+      "sources": [
+        "https://www.starlocal.nl/blog/",
+        "https://www.starlocal.nl/website-laten-maken/breda/",
+        "src/data/blog/municipal-nov03.json",
+        "src/data/blog/municipal-dec13.json",
+        "src/data/blog/municipal-posts.ts",
+        "src/views/MunicipalBlogPostPage.astro"
+      ],
+      "overlapReview": "Opmeer behandelt assortiment, variantstatus en de vraagroute bij onzekere voorraad. De nieuwe gids begint nadat een product uitverkocht blijkt en geeft een werkwijze voor een zelfstandig herkenbaar alternatief, een expliciete keuze en controle van productlinks en winkelwagen. Tijdelijk aanbod en veranderde openingsuren behandelen deze productkeuze niet."
     },
     {
       "slot": 80,
