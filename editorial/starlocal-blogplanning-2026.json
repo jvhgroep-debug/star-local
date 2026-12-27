@@ -2906,12 +2906,12 @@
       "website": "starlocal.nl",
       "municipality": "Tilburg",
       "originalPlannedAt": "2026-12-25T15:00:00+04:00",
-      "topic": "Onderhoud en eigenaarschap afspreken",
-      "title": "Tilburg: Wie houdt welke website-informatie bij?",
-      "slug": null,
-      "imageSource": null,
-      "photoType": null,
-      "status": "planned",
+      "topic": "Openstaande wijzigingen overdragen bij wisselend websitebeheer",
+      "title": "Websitebeheer overdragen: welke wijzigingen mag uw collega niet missen?",
+      "slug": "tilburg-websitebeheer-overdragen-openstaande-wijzigingen",
+      "imageSource": "https://www.starlocal.nl/images/projects/project-star-local.webp",
+      "photoType": "Bestaand eigen portfoliobeeld van Star Local; geen Tilburgse klantcase of resultaatclaim.",
+      "status": "source-written",
       "published": false,
       "sourceCommitted": false,
       "deploymentConfirmed": false,
@@ -2927,7 +2927,28 @@
         "editorialIntent": "Geef bestaande klanten een eigen herkenbare contactroute"
       },
       "editorialAssignmentFromKey": "starlocal.nl|Tilburg|2026-11-23T15:00:00+04:00",
-      "scheduleActive": true
+      "scheduleActive": true,
+      "imageApproved": true,
+      "photoPermission": "Johan, 30 oktober 2026; eigen portfoliobeeld toegestaan, visueel gecontroleerd.",
+      "datePublished": "2026-12-27T04:01:18.666430+04:00",
+      "publicUrl": "https://www.starlocal.nl/blog/tilburg-websitebeheer-overdragen-openstaande-wijzigingen/",
+      "searchIntent": "Hoe draag ik openstaande websitewijzigingen over als een collega mijn websitebeheer overneemt?",
+      "sources": [
+        "https://www.starlocal.nl/blog/",
+        "https://www.starlocal.nl/diensten/website-onderhoud/",
+        "https://www.starlocal.nl/website-laten-maken/tilburg/",
+        "src/data/blog/municipal-nov05.json",
+        "src/data/blog/municipal-oct29.json",
+        "src/data/services.ts"
+      ],
+      "overlapReview": "Breda behandelt vaste rollen per soort wijziging en noemt overdraagbaarheid kort. Roermond behandelt de afloop van één tijdelijk aanbod; Montfoort bespreekt feedback op een conceptwebsite en de domeingids behandelt een overstap van bouwer. Deze gids behandelt de feitelijke overdrachtsdag: bestaande open taken en afhankelijkheden vastleggen, werk overnemen op een afgesproken moment en één open taak door de opvolger laten nalopen. Geen nieuwe pakketclaims.",
+      "priorPublicationCheck": {
+        "main": "16866302bfc35968ab3cf62d10074ac6e4a8cc76",
+        "production": "03703af9-a603-44b0-b3a3-6422944a49fa completed/success",
+        "openPRs": 0,
+        "actionsForMain": 0,
+        "previousCentralRun": "27 december voorafgaande controle afgerond zonder open publicaties; geen gelijktijdig Star Local-werk aangetroffen."
+      }
     },
     {
       "slot": 89,
